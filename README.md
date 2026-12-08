@@ -42,3 +42,5 @@ GitHub provides an independent distribution platform, allowing launcher updates 
 ---
 
 **LordsCraft Network © 2026**
+<img width="1002" height="156" alt="minecraft_title_5" src="https://github.com/user-attachments/assets/dc5f7b30-c46e-4dd7-94e5-edb71fe06f26" />
+
